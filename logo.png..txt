@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trámites y Servicios Digitales - Marisol López</title>
+    <!-- Iconos elegantes -->
+    <link rel="stylesheet" href="https://cloudflare.com">
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        body {
+            background: linear-gradient(135deg, #fdf8f5 0%, #f4eae4 100%);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            padding: 20px;
+        }
+        .card {
+            background: #ffffff;
+            border-radius: 30px;
+            box-shadow: 0 20px 40px rgba(163, 119, 111, 0.12);
+            max-width: 380px;
+            width: 100%;
+            padding: 40px 28px;
+            text-align: center;
+            border: 1px solid rgba(230, 203, 196, 0.5);
+            position: relative;
+        }
+        .card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 8px;
+            background: linear-gradient(90deg, #d4af37, #c8968e);
+            border-top-left-radius: 30px;
+            border-top-right-radius: 30px;
+        }
+        .avatar-container {
+            width: 95px;
+            height: 95px;
+            background: linear-gradient(135deg, #c8968e 0%, #a3776f 100%);
+            border-radius: 50%;
+            margin: 10px auto 24px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            color: #ffffff;
+            font-size: 30px;
+            font-weight: 600;
+            letter-spacing: 1px;
+            box-shadow: 0 10px 20px rgba(163, 119, 111, 0.25);
+            border: 3px solid #ffffff;
+        }
+        h1 {
+            color: #2c211f;
+            font-size: 25px;
+            font-weight: 700;
+            margin-bottom: 6px;
+            letter-spacing: -0.5px;
+        }
+        h2 {
+            color: #a3776f;
+            font-size: 14px;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            margin-bottom: 20px;
+        }
+        .tag {
+            background-color: #faf0ed;
+            color: #a3776f;
+            padding: 8px 18px;
+            border-radius: 50px;
+            font-size: 13px;
+            font-weight: 600;
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            margin-bottom: 35px;
+            border: 1px solid #f3ded7;
+            letter-spacing: 0.3px;
+        }
+        .btn-container {
+            display: flex;
+            flex-direction: column;
+            gap: 14px;
+        }
+        .btn {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 12px;
+            color: white;
+            text-decoration: none;
+            padding: 16px;
+            border-radius: 16px;
+            font-size: 15px;
+            font-weight: 600;
+            transition: all 0.3s ease;
+            box-shadow: 0 6px 15px rgba(163, 119, 111, 0.15);
+        }
+        .btn-whatsapp {
+            background-color: #a3776f;
+        }
+        .btn-whatsapp:hover {
+            background-color: #8c625a;
+            transform: translateY(-2px);
+            box-shadow: 0 8px 20px rgba(163, 119, 111, 0.25);
+        }
+        .btn-call {
+            background-color: #ffffff;
+            color: #4a3b32;
+            border: 1px solid #e6cbc4;
+        }
+        .btn-call:hover {
+            background-color: #faf0ed;
+            transform: translateY(-2px);
+            box-shadow: 0 8px 20px rgba(163, 119, 111, 0.1);
+        }
+        .footer {
+            margin-top: 35px;
+            font-size: 11px;
+            color: #b5a49e;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="card">
+        <div class="avatar-container">
+            ML
+        </div>
+        <h1>Marisol López Jaime</h1>
+        <h2>Trámites y Servicios Digitales</h2>
+        
+        <div class="tag">
+            <i class="fa-regular fa-file-lines"></i> Constancias de Situación Fiscal
+        </div>
+
+        <div class="btn-container">
+            <!-- Botón de WhatsApp elegante -->
+            <a href="https://wa.me" class="btn btn-whatsapp" target="_blank">
+                <i class="fa-brands fa-whatsapp" style="font-size: 18px;"></i> Contactar por WhatsApp
+            </a>
+
+            <!-- Botón de llamada elegante -->
+            <a href="tel:6441256503" class="btn btn-call">
+                <i class="fa-solid fa-phone" style="font-size: 14px; color: #a3776f;"></i> Llamar por Teléfono
+            </a>
+        </div>
+
+        <div class="footer">
+            Atención Digital Personalizada
+        </div>
+    </div>
+
+</body><!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gestión en Línea - Marisol López</title>
+    <link rel="stylesheet" href="https://cloudflare.com">
+    <style>
+        body {
+            background-color: #000000;
+            color: #FFFFFF;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            text-align: center;
+            padding: 20px;
+            margin: 0;
+        }
+        .container {
+            max-width: 450px;
+            margin: 0 auto;
+            background: #0d0d0d;
+            border: 2px solid #D4AF37;
+            border-radius: 20px;
+            padding: 30px 20px;
+            box-shadow: 0px 0px 20px rgba(212, 175, 55, 0.2);
+        }
+        .logo-img {
+            max-width: 180px;
+            height: auto;
+            margin: 0 auto 15px auto;
+            display: block;
+        }
+        h1 {
+            color: #D4AF37;
+            font-size: 26px;
+            margin: 10px 0 5px 0;
+        }
+        .subtitle {
+            color: #e6c667;
+            font-size: 16px;
+            font-style: italic;
+            margin-bottom: 20px;
+        }
+        .phrase {
+            font-size: 14px;
+            line-height: 1.5;
+            color: #cccccc;
+            border-left: 3px solid #D4AF37;
+            padding-left: 10px;
+            margin: 20px 10px;
+            text-align: left;
+        }
+        h3 {
+            color: #D4AF37;
+            font-size: 18px;
+            border-bottom: 1px solid #333;
+            padding-bottom: 5px;
+            margin-top: 25px;
+        }
+        .services-list {
+            text-align: left;
+            padding-left: 10px;
+            margin-bottom: 25px;
+        }
+        .service-item {
+            display: flex;
+            align-items: center;
+            margin: 12px 0;
+            font-size: 15px;
+        }
+        .service-item i {
+            color: #D4AF37;
+            margin-right: 12px;
+            width: 20px;
+            text-align: center;
+        }
+        .pdf-note {
+            font-size: 13px;
+            color: #999999;
+            font-style: italic;
+            margin-bottom: 30px;
+        }
+        .btn-whatsapp {
+            background-color: #D4AF37;
+            color: #000000;
+            text-decoration: none;
+            padding: 15px 30px;
+            border-radius: 50px;
+            font-weight: bold;
+            font-size: 16px;
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            transition: 0.3s;
+            box-shadow: 0px 4px 15px rgba(212, 175, 55, 0.4);
+        }
+        .btn-whatsapp:hover {
+            background-color: #f1c40f;
+            transform: scale(1.03);
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <!-- Tu logotipo original enlazado -->
+        <img src="logo.png" alt="Logotipo Gestión en Línea" class="logo-img">
+
+        <h1>Marisol López Jaime</h1>
+        <div class="subtitle">Trámites y Services Digitales</div>
+
+        <p class="phrase">
+            "Gestionamos tus trámites directamente en plataformas oficiales, con seguridad, confianza y atención personalizada."
+        </p>
+
+        <h3>Nuestros Servicios</h3>
+        <div class="services-list">
+            <div class="service-item"><i class="fas fa-file-invoice"></i> Constancia de Situación Fiscal</div>
+            <div class="service-item"><i class="fas fa-id-card"></i> Actas (Nacimiento, Matrimonio)</div>
+            <div class="service-item"><i class="fas fa-search-location"></i> Localización de NSS</div>
+            <div class="service-item"><i class="fas fa-shield-alt"></i> Vigencia de Derechos</div>
+            <div class="service-item"><i class="fas fa-fingerprint"></i> CURP</div>
+            <div class="service-item"><i class="fas fa-calendar-alt"></i> Citas SAT o INE</div>
+            <div class="service-item"><i class="fas fa-briefcase"></i> Inscripción a la Modalidad 10</div>
+        </div>
+
+        <p class="pdf-note">📋 Todo se entrega en formato PDF listo para imprimir.</p>
+
+        <a href="https://wa.me" class="btn-whatsapp" target="_blank">
+            <i class="fab fa-whatsapp" style="font-size: 20px;"></i> Iniciar Trámite por WhatsApp
+        </a>
+    </div>
+
+</body>
+</html>
+</html>
